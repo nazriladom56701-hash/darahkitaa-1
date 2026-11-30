@@ -203,8 +203,8 @@ Dibuat sebagai proyek akhir mata kuliah Pemrograman Web.
 
 | | |
 |---|---|
-| **Nama** | [Nama Lengkap] |
-| **NIM** | [NIM] |
-| **Program Studi** | [Prodi] |
-| **Universitas** | [Nama Universitas] |
-| **Tahun** | 2024 |
+| **Nama** | M. Nazril A'dom Hasan |
+| **NIM** | 2321400080 |
+| **Program Studi** | Teknik Informatika |
+| **Universitas** | Universitas Nurul Jadid |
+| **Tahun** | 2026 |
